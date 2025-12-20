@@ -1,0 +1,26 @@
+id,title,author,year,category,status
+1,Introduction to Haskell,Graham Hutton,2016,Programming,Available
+2,Learn You a Haskell for Great Good!,Miran Lipovača,2011,Programming,Borrowed
+3,Clean Code,Robert C. Martin,2008,Programming,Available
+4,The Pragmatic Programmer,Andrew Hunt,1999,Programming,Available
+5,Design Patterns,Erich Gamma,1994,Programming,Available
+6,The Great Gatsby,F. Scott Fitzgerald,1925,Fiction,Available
+7,To Kill a Mockingbird,Harper Lee,1960,Fiction,Borrowed
+8,1984,George Orwell,1949,Fiction,Available
+9,Harry Potter and the Philosopher's Stone,J.K. Rowling,1997,Fantasy,Borrowed
+10,Harry Potter and the Chamber of Secrets,J.K. Rowling,1998,Fantasy,Available
+11,Harry Potter and the Prisoner of Azkaban,J.K. Rowling,1999,Fantasy,Available
+12,The Hobbit,J.R.R. Tolkien,1937,Fantasy,Available
+13,The Lord of the Rings,J.R.R. Tolkien,1954,Fantasy,Borrowed
+14,You Can Win,Shiv Khera,1998,Self-Help,Available
+15,Rich Dad Poor Dad,Robert Kiyosaki,1997,Self-Help,Available
+16,Think and Grow Rich,Napoleon Hill,1937,Self-Help,Available
+17,The Power of Your Subconscious Mind,Joseph Murphy,1963,Self-Help,Available
+18,Atomic Habits,James Clear,2018,Self-Help,Borrowed
+19,Database System Concepts,Silberschatz,2010,Education,Available
+20,Operating System Concepts,Silberschatz,2009,Education,Available
+21,Introduction to Algorithms,Thomas H. Cormen,2009,Education,Available
+22,Digital Logic Design,M. Morris Mano,2002,Education,Available
+23,The 7 Habits of Highly Effective People,Stephen R. Covey,1989,Self-Help,Borrowed
+24,Wings of Fire,A.P.J. Abdul Kalam,1999,Biography,Available
+25,The Story of My Experiments with Truth,Mahatma Gandhi,1927,Biography,Available
